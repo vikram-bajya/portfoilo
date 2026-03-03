@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --card: rgba(255, 255, 255, 0.04);
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #4f46e5;
+  --accent: #06b6d4;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(135deg, #0b1020 0%, #0b122b 60%, #0b1020 100%);
+  color: var(--text);
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-md bg-primary text-white shadow-md; 
+}
+.btn.secondary {
+  @apply bg-transparent text-white border border-white/30;
+}
+
+.section { padding: 4rem 0; }
+.section + .section { padding-top: 0; }
+
+/* Developer vibe: slightly monospace code snippet styling in footer and code-like UI */
+code {
+  font-family: ui-monospace,SFMono-Regular,Monaco,Consolas,monospace;
+  font-size: 0.75rem;
+  background: rgba(0,0,0,0.25);
+  color: #34d399; /* pleasant green for code */
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+}

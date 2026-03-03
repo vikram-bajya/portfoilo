@@ -1,0 +1,26 @@
+{
+  "projects": [
+    {
+      "id": "portfolio",
+      "title": "Portfolio Website",
+      "description": "Animated, responsive portfolio with project filtering and a contact form.",
+      "image": "https://images.unsplash.com/photo-1527443154391-507e9dc6c5d6?auto=format&fit=crop&w=1200&q=60",
+      "tech": ["Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"],
+      "live": "https://your-domain.example",
+      "repo": "https://github.com/your-username/portfolio",
+      "date": "2025",
+      "highlights": ["Animated hero", "Accessible components", "SEO-friendly"]
+    },
+    {
+      "id": "ecomm",
+      "title": "E-Commerce Frontend",
+      "description": "Product catalog with search, filters, and cart simulation.",
+      "image": "https://images.unsplash.com/photo-1527443153447-4f20f2d3503a?auto=format&fit=crop&w=1200&q=60",
+      "tech": ["React", "TypeScript", "Tailwind CSS"],
+      "live": "https://example.com/ecommerce",
+      "repo": "https://github.com/your-username/ecommerce",
+      "date": "2024",
+      "highlights": ["Responsive grid", "Accessible forms", "Optimized images"]
+    }
+  ]
+}
